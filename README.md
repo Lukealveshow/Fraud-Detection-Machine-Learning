@@ -23,7 +23,16 @@ O modelo foi desenvolvido utilizando Python no Google Colab, com foco em classif
 
 ## 📊 Dataset
 
-O dataset utilizado contém informações sobre transações financeiras, incluindo:
+Este projeto utiliza o dataset **PaySim - Synthetic Financial Dataset for Fraud Detection**.
+
+📥 **Download do dataset:**
+https://www.kaggle.com/datasets/ealaxi/paysim1
+
+⚠️ O dataset não está incluído neste repositório devido ao seu tamanho (superior a 400MB).
+
+### 📌 Descrição dos dados
+
+O dataset contém informações sobre transações financeiras simuladas, incluindo:
 
 * Tipo de transação (`type`)
 * Valor da transação (`amount`)
@@ -143,13 +152,19 @@ model.predict(features)
 git clone https://github.com/seu-usuario/seu-repo.git
 ```
 
-2. Instale as dependências:
+2. Baixe o dataset no link acima e coloque na pasta:
+
+```
+data/
+```
+
+3. Instale as dependências:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Execute o notebook no Google Colab ou localmente
+4. Execute o notebook no Google Colab ou localmente
 
 ---
 
@@ -169,8 +184,8 @@ pip install -r requirements.txt
 
 Lucas Alves Martins
 
-* LinkedIn: (adicione aqui)
-* GitHub: (adicione aqui)
+* LinkedIn: https://www.linkedin.com/in/lucas-martins-43aa5419b/
+* GitHub Repositórios: https://github.com/Lukealveshow?tab=repositories
 
 ---
 
